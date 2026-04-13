@@ -1,0 +1,57 @@
+.delivery-areas {
+  padding: 2rem;
+  text-align: center;
+  background-color: #fff;
+}
+
+.delivery-areas h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.area-list {
+  display: flex;
+  flex-direction: row;   /* force horizontal layout */
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+}
+
+.area-card {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  flex: 1 1 220px;       /* flexible width but minimum size */
+  max-width: 250px;      /* prevent cards from stretching too wide */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.area-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.area-icon {
+  font-size: 2rem;
+  color: #e63946; /* red accent */
+  margin-bottom: 1rem;
+}
+
+.area-card h3 {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+  color: #222;
+}
+
+.area-card p {
+  font-size: 0.95rem;
+  color: #555;
+}

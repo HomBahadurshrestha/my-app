@@ -1,0 +1,52 @@
+.why-choose-us {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: #fff;
+}
+
+.why-choose-us h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+.subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+.reasons {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.reason {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reason:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.reason-icon {
+  font-size: 2rem;
+  color: #e63946; /* red accent */
+  margin-bottom: 1rem;
+}
+
+.reason h3 {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+  color: #222;
+}
+
+.reason p {
+  font-size: 0.95rem;
+  color: #555;
+}
